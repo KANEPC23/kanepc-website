@@ -6,7 +6,7 @@
       "subtitle": "Coaching PWA · Kane PC Original",
       "image": "/images/dc-roster.jpg",
       "alt": "Diamond Coach roster view — softball/baseball coaching PWA built by Kane PC",
-      "liveDemoUrl": "https://dc.kanepc.com",
+      "liveDemoUrl": "https://diamondcoach.app",
       "screens": [
         { "image": "/images/dc-roster.jpg",                "alt": "Roster — players, jersey numbers, positions, hitting ratings" },
         { "image": "/images/dc-rotation-grid-ai-tips.jpg", "alt": "Color-coded rotation grid with AI rule-violation analysis" },
@@ -15,6 +15,27 @@
         { "image": "/images/dc-practice-planner.jpg",      "alt": "Practice planner with focus areas and duration slider" },
         { "image": "/images/dc-import-share.jpg",          "alt": "QR import and share for rosters and lineups" }
       ]
+    },
+    {
+      "category": "webapps",
+      "title": "Diamond GC",
+      "subtitle": "GC operations platform · Kane PC Original",
+      "alt": "Diamond GC — general-contractor operations platform built by Kane PC",
+      "liveDemoUrl": "https://diamondgc.app"
+    },
+    {
+      "category": "webapps",
+      "title": "Project Citizen",
+      "subtitle": "Civic information · Kane PC Original",
+      "alt": "Project Citizen — bills, ballot and representatives in plain language",
+      "liveDemoUrl": "https://citizen.kanepc.app"
+    },
+    {
+      "category": "webapps",
+      "title": "TotalMargins",
+      "subtitle": "Job costing & billing · Kane PC Original",
+      "alt": "TotalMargins — project billing and job profitability, built by Kane PC",
+      "liveDemoUrl": "https://totalmargins.app"
     },
     {
       "category": "cameras",
